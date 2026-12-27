@@ -1,3 +1,13 @@
 /venv
 venv/
 /venv/
+
+# Downloads and local artifacts
+Downloads/
+*.bin
+context.txt
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.directory
